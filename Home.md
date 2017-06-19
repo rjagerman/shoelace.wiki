@@ -1,1 +1,1 @@
-# Lace
+Shoelace is a neural Learning to Rank library using Chainer. The goal is to make it easy to do offline learning to rank experiments on annotated learning to rank data.
